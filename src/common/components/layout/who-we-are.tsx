@@ -1,25 +1,13 @@
-"use client";
-
 import Image from "next/image";
 import Link from "next/link";
+import {
+  promises,
+  stats,
+  visionMissionGoals,
+} from "@/common/constants/who-we-are";
 import { Check } from "lucide-react";
 
 export default function WhoWeAre() {
-  const promises = [
-    { title: "Flexible Time" },
-    { title: "Quality Excellence" },
-    { title: "Expert Team" },
-    { title: "Customized Approach" },
-    { title: "Client Priority" },
-    { title: "Perfect Work" },
-  ];
-
-  const stats = [
-    { value: "15Y", label: "Experiences" },
-    { value: "20+", label: "Projects" },
-    { value: "120+", label: "Clients" },
-  ];
-
   return (
     <section
       id="whoweare"
@@ -29,7 +17,6 @@ export default function WhoWeAre() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
           {/* Left Section - Image Grid */}
           <div className="flex flex-col gap-4">
-            {/* Row 1 - Full width, large height */}
             <div className="relative w-full h-72 md:h-96 rounded-3xl overflow-hidden">
               <Image
                 src="/about1.png"
@@ -41,9 +28,7 @@ export default function WhoWeAre() {
               />
             </div>
 
-            {/* Row 2 - Left: 1 image | Right: 2 stacked images, tallest row */}
             <div className="grid grid-cols-2 gap-4" style={{ height: "420px" }}>
-              {/* Single image on left */}
               <div className="relative w-full h-full rounded-3xl overflow-hidden">
                 <Image
                   src="/about2.png"
@@ -54,7 +39,6 @@ export default function WhoWeAre() {
                 />
               </div>
 
-              {/* Two stacked images on right - bedroom taller than living room */}
               <div className="flex flex-col gap-4 h-full">
                 <div
                   className="relative w-full rounded-3xl overflow-hidden"
@@ -83,7 +67,6 @@ export default function WhoWeAre() {
               </div>
             </div>
 
-            {/* Row 3 - Full width, smaller height */}
             <div className="relative w-full h-44 md:h-52 rounded-3xl overflow-hidden">
               <Image
                 src="/about5.png"
@@ -97,9 +80,6 @@ export default function WhoWeAre() {
 
           {/* Right Section - Text Content */}
           <div className="space-y-8">
-            {/* Section Label */}
-
-            {/* Main Headline */}
             <h2 className="font-oswald text-3xl uppercase md:text-4xl lg:text-5xl font-bold leading-tight">
               <p className="text-secondary-1 font-poppins font-semibold text-sm md:text-base tracking-widest uppercase">
                 Who We Are
@@ -110,7 +90,6 @@ export default function WhoWeAre() {
               <span className="text-secondary-1">Your Unique Story</span>
             </h2>
 
-            {/* Description */}
             <p className="text-tertiary-2 text-sm md:text-base leading-relaxed text-justify">
               Welcome to our Standard Interior Pvt ltd, where we specialize in
               creating beautiful, functional, and inspiring spaces that reflect
@@ -126,7 +105,6 @@ export default function WhoWeAre() {
               </Link>
             </p>
 
-            {/* What We Promise Section */}
             <div className="space-y-6">
               <h3 className="text-xl font-light text-tertiary-2">
                 What we promise:
@@ -145,42 +123,23 @@ export default function WhoWeAre() {
               </div>
             </div>
 
-            {/* Vision, Mission, Goal Section */}
             <div className="space-y-4">
-              <div className="bg-secondary-2 px-6 py-4 rounded-lg">
-                <h4 className="text-primary font-bold text-xs md:text-base tracking-widest uppercase">
-                  Our Vision
-                </h4>
-                <div className="w-28 h-0.5 bg-primary mb-3" />
-                <p className="text-tertiary-1 text-sm md:text-base font-medium uppercase">
-                  To Create Unique And Better Design Concepts
-                </p>
-              </div>
-
-              <div className="bg-secondary-2 px-6 py-4 rounded-lg">
-                <h4 className="text-primary font-bold text-xs md:text-base tracking-widest uppercase">
-                  Our Mission
-                </h4>
-                <div className="w-32 h-0.5 bg-primary mb-3" />
-                <p className="text-tertiary-1 text-sm md:text-base font-medium uppercase">
-                  Bringing These Concepts Of Customer Demand Into Reality
-                </p>
-              </div>
-
-              <div className="bg-secondary-2 px-6 py-4 rounded-lg">
-                <h4 className="text-primary font-bold text-xs md:text-base tracking-widest uppercase">
-                  Our Goal
-                </h4>
-                <div className="w-24 h-0.5 bg-primary mb-3" />
-                <p className="text-tertiary-1 text-sm md:text-base font-medium uppercase">
-                  Create Environments That Not Only Look Beautiful But Also
-                  Provide Comfort, Functionality, And Inspiration For Our
-                  Clients.
-                </p>
-              </div>
+              {visionMissionGoals.map(({ heading, width, text }) => (
+                <div
+                  key={heading}
+                  className="bg-secondary-2 px-6 py-4 rounded-lg"
+                >
+                  <h4 className="text-primary font-bold text-xs md:text-base tracking-widest uppercase">
+                    {heading}
+                  </h4>
+                  <div className={`${width} h-0.5 bg-primary mb-3`} />
+                  <p className="text-tertiary-1 text-sm md:text-base font-medium uppercase">
+                    {text}
+                  </p>
+                </div>
+              ))}
             </div>
 
-            {/* Statistics Section */}
             <div className="flex items-center justify-between border-t border-gray-200 pt-8">
               {stats.map((stat, index) => (
                 <div key={index} className="flex items-center flex-1">

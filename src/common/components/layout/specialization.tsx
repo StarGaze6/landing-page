@@ -1,66 +1,13 @@
 "use client";
 
 import { useRef, useState } from "react";
-import {
-  ChevronLeft,
-  ChevronRight,
-  Home,
-  Brush,
-  Grid2x2,
-  Armchair,
-  Lamp,
-  Wrench,
-} from "lucide-react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
+import { specializations } from "@/common/constants/specializations";
 
 export default function Specialization() {
   const scrollContainerRef = useRef<HTMLDivElement>(null);
   const [canScrollLeft, setCanScrollLeft] = useState(false);
   const [canScrollRight, setCanScrollRight] = useState(true);
-
-  const specializations = [
-    {
-      id: 1,
-      title: "False Ceiling",
-      description:
-        "Explain littlebit abou it no idea about it what Lorem epsum",
-      icon: Home,
-    },
-    {
-      id: 2,
-      title: "Wall Treatment",
-      description:
-        "Explain littlebit abou it no idea about it what Lorem epsum",
-      icon: Brush,
-    },
-    {
-      id: 3,
-      title: "Flooring",
-      description:
-        "Explain littlebit abou it no idea about it what Lorem epsum",
-      icon: Grid2x2,
-    },
-    {
-      id: 4,
-      title: "Furniture & Handicraft",
-      description:
-        "Explain littlebit abou it no idea about it what Lorem epsum",
-      icon: Armchair,
-    },
-    {
-      id: 5,
-      title: "Smart Lighting",
-      description:
-        "Explain littlebit abou it no idea about it what Lorem epsum",
-      icon: Lamp,
-    },
-    {
-      id: 6,
-      title: "Interior Renovation",
-      description:
-        "Explain littlebit abou it no idea about it what Lorem epsum",
-      icon: Wrench,
-    },
-  ];
 
   const checkScroll = () => {
     if (scrollContainerRef.current) {

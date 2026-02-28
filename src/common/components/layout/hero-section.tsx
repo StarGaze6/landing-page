@@ -1,13 +1,10 @@
-"use client";
-
-import { ArrowRight } from "lucide-react";
 import Image from "next/image";
-import Link from "next/link";
+import LinkButton from "./link-button";
+import { ArrowRight } from "lucide-react";
 
 export default function HeroSection() {
   return (
     <section className="relative w-full h-screen rounded-b-3xl overflow-hidden">
-      {/* Background Image */}
       <Image
         src="/heroimage.png"
         alt="Hero background"
@@ -16,14 +13,10 @@ export default function HeroSection() {
         priority
       />
 
-      {/* Dark Overlay */}
       <div className="absolute inset-0 bg-black/40 z-10" />
 
-      {/* Content Container */}
       <div className="relative z-20 h-full flex flex-col justify-center items-start px-8 md:px-16 lg:px-20 pt-20">
-        {/* Main Text Content */}
         <div className="max-w-md md:max-w-lg space-y-6">
-          {/* Main Headline */}
           <div className="uppercase">
             <p className="text-white text-sm md:text-base font-semibold tracking-wide uppercase">
               Welcome to Standard Interior
@@ -36,20 +29,16 @@ export default function HeroSection() {
             </p>
           </div>
 
-          {/* Description */}
           <p className="text-white text-sm md:text-base leading-relaxed opacity-90">
             Professional interior and exterior design management that exceeds
             expectations. From concept to completion, we deliver excellence.
           </p>
 
-          {/* CTA Button */}
           <div className="pt-4">
-            <Link href="#services">
-              <button className="cursor-pointer uppercase bg-secondary-1 text-white px-4 py-3 rounded-full font-bold flex items-center gap-2 transition transform hover:scale-105">
-                Our Services
-                <ArrowRight size={20} />
-              </button>
-            </Link>
+            <LinkButton href="#services">
+              Our Services
+              <ArrowRight size={20} />
+            </LinkButton>
           </div>
         </div>
       </div>
