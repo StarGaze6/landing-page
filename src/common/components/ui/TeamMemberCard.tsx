@@ -1,6 +1,6 @@
 "use client";
 
-import type { TeamMember } from "@/common/types/TeamTypes";
+import type { TeamMember } from "@/common/types";
 import Image from "next/image";
 import { Button } from "./button";
 import { ArrowRight } from "lucide-react";
@@ -15,9 +15,9 @@ export default function TeamMemberCard({
   onViewProfile,
 }: TeamMemberCardProps) {
   return (
-    <div className="bg-[#f0ebe4] rounded-2xl p-6 md:p-8 flex flex-col md:flex-row gap-6 md:gap-8 items-start relative min-h-55">
+    <div className="bg-secondary-2 rounded-2xl p-6 md:p-8 flex flex-col md:flex-row gap-6 md:gap-8 items-start relative min-h-55">
       {/* Photo */}
-      <div className="w-full md:w-44 h-64 md:h-52 shrink-0 rounded-xl bg-[#ddd5c8] overflow-hidden flex items-center justify-center">
+      <div className="w-full md:w-44 h-64 md:h-52 shrink-0 rounded-xl bg-tertiary-5 overflow-hidden flex items-center justify-center">
         {member.image ? (
           <Image
             src={member.image}
@@ -44,11 +44,11 @@ export default function TeamMemberCard({
         <h3 className="font-inter text-2xl md:text-[32px] font-bold text-primary">
           {member.name}
         </h3>
-        <p className="font-poppins text-sm md:text-base text-[#8a7a6a] tracking-widest mb-3 md:mb-5 uppercase">
+        <p className="font-poppins text-sm md:text-base text-tertiary-3 tracking-widest mb-3 md:mb-5 uppercase">
           {member.role}
         </p>
 
-        <p className="font-poppins relative text-sm md:text-base italic text-[#5a4a3a] max-w-lg leading-relaxed pt-5">
+        <p className="font-poppins relative text-sm md:text-base italic text-tertiary-3 max-w-lg leading-relaxed pt-5">
           <Image
             src={"/QuoteIcon.svg"}
             alt="icon"

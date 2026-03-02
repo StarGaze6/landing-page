@@ -5,49 +5,9 @@ import { useState } from "react";
 import { Button } from "../ui/button";
 import ProjectCard from "../ui/ProjectCard";
 import useResponsive from "@/common/hooks/useCardPerView";
+import { projects } from "@/common/constants/projects";
 
-const projects = [
-  {
-    id: "1",
-    title: "Home Interior Design",
-    location: "Bhaktapur",
-    subtitle: "AT SIFAL MR. NAWARAJ TIMALSINA",
-    mainImage: "/image7.png",
-    thumbnails: ["/image8.png", "/image9.png", "/image10.png"],
-  },
-  {
-    id: "2",
-    title: "Home Interior Design",
-    location: "Bhaktapur",
-    subtitle: "AT SIFAL MR. NAWARAJ TIMALSINA",
-    mainImage: "/image7.png",
-    thumbnails: ["/image8.png", "/image9.png", "/image10.png"],
-  },
-  {
-    id: "3",
-    title: "Home Interior Design",
-    location: "Bhaktapur",
-    subtitle: "AT SIFAL MR. NAWARAJ TIMALSINA",
-    mainImage: "/image7.png",
-    thumbnails: ["/image8.png", "/image9.png", "/image10.png"],
-  },
-  {
-    id: "4",
-    title: "Living Room Makeover",
-    location: "Kathmandu",
-    subtitle: "AT MAHARAJGUNJ MR. BIKASH SHRESTHA",
-    mainImage: "/image7.png",
-    thumbnails: ["/image8.png", "/image9.png", "/image10.png"],
-  },
-  {
-    id: "5",
-    title: "Office Interior Design",
-    location: "Lalitpur",
-    subtitle: "AT PATAN MS. SUNITA MAHARJAN",
-    mainImage: "/image7.png",
-    thumbnails: ["/image8.png", "/image9.png", "/image10.png"],
-  },
-];
+
 
 export default function OurProjects() {
   const { cardsPerView, step } = useResponsive();
@@ -112,7 +72,7 @@ export default function OurProjects() {
               key={i}
               onClick={() => setStartIndex(Math.min(i * step, maxStart))}
               className={`h-2 rounded-full border-none cursor-pointer p-0 transition-all duration-300 ${
-                activeDot === i ? "w-6 bg-[#C8A97E]" : "w-2 bg-[#d6d0c8]"
+                activeDot === i ? "w-6 bg-secondary-1" : "w-2 bg-secondary-2"
               }`}
             />
           ))}

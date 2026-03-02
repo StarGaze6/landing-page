@@ -47,7 +47,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
             key={idx}
             onClick={() => setActiveThumb(idx)}
             className={`rounded-md overflow-hidden shrink-0 p-0 bg-transparent cursor-pointer transition-all duration-200 border-2 ${
-              activeThumb === idx ? "border-[#C8A97E]" : "border-transparent"
+              activeThumb === idx ? "border-secondary-1" : "border-transparent"
             }`}
           >
             <Image
