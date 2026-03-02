@@ -1,4 +1,5 @@
 import ContactUs from "@/common/components/layout/ContactUs";
+import Footer from "@/common/components/layout/Footer";
 import HeroSection from "@/common/components/layout/hero-section";
 import Navbar from "@/common/components/layout/navbar";
 import OurProjects from "@/common/components/layout/OurProjects";
@@ -10,14 +11,13 @@ export default function HomePage() {
   return (
     <>
       <Navbar />
-      <main className="w-full min-h-screen">
-        <HeroSection />
-        <WhoWeAre />
-        <Specialization />
-        <OurProjects />
-        <TeamMembers />
-        <ContactUs />
-      </main>
+      <HeroSection />
+      <WhoWeAre />
+      <Specialization />
+      <OurProjects />
+      <TeamMembers />
+      <ContactUs />
+      <Footer />
     </>
   );
 }
