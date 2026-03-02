@@ -1,3 +1,4 @@
+import ContactUs from "@/common/components/layout/ContactUs";
 import HeroSection from "@/common/components/layout/hero-section";
 import Navbar from "@/common/components/layout/navbar";
 import OurProjects from "@/common/components/layout/OurProjects";
@@ -15,6 +16,7 @@ export default function HomePage() {
         <Specialization />
         <OurProjects />
         <TeamMembers />
+        <ContactUs />
       </main>
     </>
   );

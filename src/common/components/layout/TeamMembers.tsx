@@ -129,7 +129,7 @@ export default function TeamMembers() {
     setCurrentIndex((i) => (i + 1) % teamMembers.length);
 
   return (
-    <section className="py-10 font-serif">
+    <section className="py-10 lg:py-14 font-poppins">
       {/* Header Row */}
       <div className="flex items-center justify-between mb-6 lg:mb-8">
           <h2 className="m-0 font-inter text-2xl md:text-[32px] font-extrabold text-primary tracking-tight uppercase">
