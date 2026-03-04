@@ -7,8 +7,6 @@ import ProjectCard from "../ui/ProjectCard";
 import useResponsive from "@/common/hooks/useCardPerView";
 import { projects } from "@/common/constants/projects";
 
-
-
 export default function OurProjects() {
   const { cardsPerView, step } = useResponsive();
   const [startIndex, setStartIndex] = useState(0);
@@ -44,6 +42,7 @@ export default function OurProjects() {
               size={"icon"}
               onClick={handlePrev}
               disabled={!canPrev}
+              aria-label="Previous projects"
             >
               <ChevronLeft size={24} />
             </Button>
@@ -52,6 +51,7 @@ export default function OurProjects() {
               size={"icon"}
               onClick={handleNext}
               disabled={!canNext}
+              aria-label="Next projects"
             >
               <ChevronRight className="p-0" size={24} />
             </Button>
@@ -70,6 +70,9 @@ export default function OurProjects() {
           {Array.from({ length: dotCount }).map((_, i) => (
             <button
               key={i}
+              type="button"
+              aria-label={`Go to page ${i + 1}`}
+              aria-current={activeDot === i ? "true" : undefined}
               onClick={() => setStartIndex(Math.min(i * step, maxStart))}
               className={`h-2 rounded-full border-none cursor-pointer p-0 transition-all duration-300 ${
                 activeDot === i ? "w-6 bg-secondary-1" : "w-2 bg-secondary-2"
