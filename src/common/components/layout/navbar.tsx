@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { ArrowRight, Menu, X } from "lucide-react";
 import { navLinks } from "@/common/constants/nav-links";
+import Image from "next/image";
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -13,8 +14,15 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto">
         <div className="bg-white bg-opacity-95 backdrop-blur-md rounded-full flex items-center justify-between px-6 md:px-8 py-2">
           {/* Logo */}
-          <div className="font-bold text-lg md:text-xl tracking-wider">
-            <span className="text-secondary-1">SIPL</span>
+          <div className="flex items-center">
+            <Image
+              src="/logo.png"
+              alt="Standard Interior Pvt. Ltd Logo"
+              width={60}
+              height={40}
+              priority
+              className="w-12 md:w-14 h-auto"
+            />
           </div>
 
           {/* Desktop Navigation Menu */}
@@ -41,7 +49,7 @@ export default function Navbar() {
           </Link>
 
           <button
-            className="md:hidden text-gray-800 cursor-pointer"
+            className="md:hidden text-gray-800 cursor-pointer hover:text-secondary-1"
             onClick={() => setMenuOpen(!menuOpen)}
             aria-label="Toggle menu"
           >
