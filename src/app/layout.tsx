@@ -16,11 +16,11 @@ const oswald = Oswald({
 });
 
 export const inter = Inter({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
-  variable: '--font-inter',
-  display: 'swap',
-})
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-inter",
+  display: "swap",
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL(env.siteUrl),
@@ -177,8 +177,10 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body className={`${poppins.variable} ${inter.variable} ${oswald.variable} antialiased `}>
-        {children}
+      <body
+        className={`${poppins.variable} ${inter.variable} ${oswald.variable} antialiased `}
+      >
+        <div className="content-grid">{children}</div>
       </body>
     </html>
   );
