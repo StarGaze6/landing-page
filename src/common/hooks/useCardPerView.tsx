@@ -16,16 +16,17 @@ function getStep(): number {
 }
 
 export default function useResponsive() {
-  const [cardsPerView, setCardsPerView] = useState<number>(getCardsPerView);
-  const [step, setStep] = useState<number>(getStep);
+  const [cardsPerView, setCardsPerView] = useState(3);
+  const [step, setStep] = useState(2);
 
   useEffect(() => {
-    const onResize = () => {
+    const update = () => {
       setCardsPerView(getCardsPerView());
       setStep(getStep());
     };
-    window.addEventListener("resize", onResize);
-    return () => window.removeEventListener("resize", onResize);
+    update();
+    window.addEventListener("resize", update);
+    return () => window.removeEventListener("resize", update);
   }, []);
 
   return { cardsPerView, step };
