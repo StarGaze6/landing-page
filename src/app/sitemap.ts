@@ -1,10 +1,10 @@
+import { env } from "@/config/env";
 import { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL!;
   return [
     {
-      url: baseUrl,
+      url: env.siteUrl,
       lastModified: new Date(),
       changeFrequency: "weekly",
       priority: 1,

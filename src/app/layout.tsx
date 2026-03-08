@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import { Poppins, Oswald } from "next/font/google";
 import "./globals.css";
-
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL!;
+import { env } from "@/config/env";
 
 const poppins = Poppins({
   variable: "--font-poppins",
@@ -17,7 +16,7 @@ const oswald = Oswald({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(siteUrl),
+  metadataBase: new URL(env.siteUrl),
   title: {
     default:
       "Standard Interior Pvt. Ltd — Interior & Exterior Solutions, Nepal",
@@ -47,13 +46,13 @@ export const metadata: Metadata = {
     title: "Standard Interior Pvt. Ltd — Interior & Exterior Solutions, Nepal",
     description:
       "Transforming spaces with creative interior and exterior design solutions across Nepal. False ceiling, flooring, furniture, lighting, landscape & more.",
-    url: siteUrl,
+    url: env.siteUrl,
     siteName: "Standard Interior Pvt. Ltd",
     locale: "en_NP",
     type: "website",
     images: [
       {
-        url: `${siteUrl}/og-image.jpg`,
+        url: `${env.siteUrl}/og-image.jpg`,
         width: 1200,
         height: 630,
         alt: "Standard Interior Pvt. Ltd",
@@ -65,7 +64,7 @@ export const metadata: Metadata = {
     title: "Standard Interior Pvt. Ltd — Interior & Exterior Solutions, Nepal",
     description:
       "Your trusted partner for quality interior and exterior solutions in Nepal.",
-    images: [`${siteUrl}/og-image.jpg`],
+    images: [`${env.siteUrl}/og-image.jpg`],
   },
   robots: {
     index: true,
@@ -85,9 +84,9 @@ const organizationSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   name: "Standard Interior Pvt. Ltd",
-  url: siteUrl,
-  logo: `${siteUrl}/logo.png`,
-  image: `${siteUrl}/og-image.jpg`,
+  url: env.siteUrl,
+  logo: `${env.siteUrl}/logo.png`,
+  image: `${env.siteUrl}/og-image.jpg`,
   description:
     "Your trusted partner for quality interior and exterior solutions in Nepal.",
   address: {
@@ -100,7 +99,6 @@ const organizationSchema = {
   email: "standardinterior02@gmail.com",
   areaServed: "NP",
   availableLanguage: ["English", "Nepali"],
-  sameAs: [],
   contactPoint: [
     {
       "@type": "ContactPoint",
