@@ -4,7 +4,7 @@ import { ArrowRight } from "lucide-react";
 
 export default function HeroSection() {
   return (
-    <section className="relative w-full h-screen rounded-b-3xl overflow-hidden">
+    <section className="full-width relative w-full min-h-screen overflow-hidden">
       <Image
         src="/heroimage.png"
         alt="Hero background"
@@ -13,7 +13,7 @@ export default function HeroSection() {
         priority
       />
 
-      <div className="absolute inset-0 bg-black/40 z-10" />
+      <div className="absolute inset-0 bg-black/40 z-10 rounded-b-3xl" />
 
       <div className="relative z-20 h-full flex flex-col justify-center items-start px-8 md:px-16 lg:px-20 pt-20">
         <div className="max-w-md md:max-w-lg space-y-6">

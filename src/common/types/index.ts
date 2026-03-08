@@ -30,3 +30,18 @@ export type VisionMissionGoal = {
   width: string;
   text: string;
 };
+
+export type TeamMemberSection = {
+  title: string;
+  items: string[];
+}
+
+export type TeamMember = {
+  id: number;
+  name: string;
+  role: string;
+  quote: string;
+  image: string | null;
+  workedAs: string[];
+  sections: TeamMemberSection[];
+}

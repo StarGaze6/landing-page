@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Poppins, Oswald } from "next/font/google";
+import { Poppins, Oswald, Inter } from "next/font/google";
 import "./globals.css";
 import { env } from "@/config/env";
 
@@ -14,6 +14,13 @@ const oswald = Oswald({
   subsets: ["latin"],
   weight: ["300", "400", "500", "600", "700"],
 });
+
+export const inter = Inter({
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700'],
+  variable: '--font-inter',
+  display: 'swap',
+})
 
 export const metadata: Metadata = {
   metadataBase: new URL(env.siteUrl),
@@ -170,7 +177,7 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body className={`${poppins.variable} ${oswald.variable} antialiased `}>
+      <body className={`${poppins.variable} ${inter.variable} ${oswald.variable} antialiased `}>
         {children}
       </body>
     </html>
