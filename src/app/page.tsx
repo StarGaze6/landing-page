@@ -1,5 +1,5 @@
 import ContactUs from "@/common/components/layout/contact-us";
-import Footer from "@/common/components/layout/footer";
+import Footer from "@/common/components/layout/Footer";
 import HeroSection from "@/common/components/layout/hero-section";
 import Navbar from "@/common/components/layout/navbar";
 import OurProjects from "@/common/components/layout/our-projects";

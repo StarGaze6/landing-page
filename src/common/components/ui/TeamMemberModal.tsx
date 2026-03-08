@@ -1,4 +1,4 @@
-import type { TeamMember } from "@/common/types/TeamTypes";
+import { TeamMember } from "@/common/types";
 import { Button } from "./button";
 import { X } from "lucide-react";
 import Image from "next/image";
@@ -68,7 +68,13 @@ export default function TeamMemberModal({
 
             {/* Quote */}
             <p className="italic text-primary leading-relaxed relative py-4">
-              <Image src={"/QuoteIcon.svg"} alt="icon" width={40} height={40} className="absolute -top-2 opacity-50" />
+              <Image
+                src={"/QuoteIcon.svg"}
+                alt="icon"
+                width={40}
+                height={40}
+                className="absolute -top-2 opacity-50"
+              />
               {member.quote}
             </p>
 
