@@ -2,10 +2,10 @@ export const projects = [
   {
     id: "1",
     title: "Home Interior Design",
-    location: "Bhaktapur",
+    location: "Baglung",
     subtitle: "AT SIFAL MR. NAWARAJ TIMALSINA",
-    mainImage: "/image7.png",
-    thumbnails: ["/image8.png", "/image9.png", "/image10.png"],
+    mainImage: "/baglung/1.png",
+    thumbnails: ["/baglung/2.png", "/baglung/3.png", "/baglung/4.png"],
   },
   {
     id: "2",
