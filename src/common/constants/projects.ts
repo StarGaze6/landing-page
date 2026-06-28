@@ -1,11 +1,12 @@
 export const projects = [
   {
     id: "1",
-    title: "Home Interior Design",
+    title: "A welcoming space.",
     location: "Baglung",
-    subtitle: "AT SIFAL MR. NAWARAJ TIMALSINA",
-    mainImage: "/baglung/1.png",
-    thumbnails: ["/baglung/2.png", "/baglung/3.png", "/baglung/4.png"],
+    subtitle: "A perfect blend of neoclassical detailing",
+    //, showcasing a perfect blend of neoclassical detailing with clean lines and warmth of modern design.",
+    mainImage: "/sites/baglung/1.png",
+    thumbnails: ["/sites/baglung/2.png", "/sites/baglung/3.png", "/sites/baglung/4.png"],
   },
   {
     id: "2",
