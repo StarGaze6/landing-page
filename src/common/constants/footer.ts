@@ -15,5 +15,7 @@ export const footerData = {
   socialLinks: {
     instagram: "https://instagram.com",
     facebook: "https://facebook.com",
+    tiktok: "https://tiktok.com",
+    x: "https://x.com"
   },
 };

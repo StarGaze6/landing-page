@@ -1,7 +1,7 @@
 export const projects = [
   {
     id: "1",
-    title: "Home Interior Design",
+    title: "A welcoming space.",
     location: "Baglung",
     subtitle: "AT SIFAL MR. NAWARAJ TIMALSINA",
     mainImage: "/sites/baglung/1.png",
