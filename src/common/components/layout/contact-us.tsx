@@ -37,7 +37,7 @@ export default function ContactUs() {
       <div className="max-w-7xl mx-auto">
         {/* Hero Heading */}
         <h2 className="text-center mx-auto text-3xl lg:text-5xl font-semibold text-primary leading-tight uppercase tracking-tight">
-          Build Your Own Dream House Design <br /> Or Any Design Now
+          Your next chapter starts <br /> with a beautiful space.
         </h2>
 
         {/* Contact Us Label */}
@@ -47,10 +47,7 @@ export default function ContactUs() {
           </p>
           {/* Description */}
           <p className="text-tertiary-2">
-            We/our proposed design suits your dream design and would love to meet
-            you for further refining of the proposal. If you have any queries at
-            any stage feel free to contact us. It is always better to resolve any
-            aspects to the design while it is still on paper
+            Tell us about your space, your ideas, and what matters to you. Let’s explore how we can bring your vision to life.
           </p>
         </div>
 
@@ -102,6 +99,7 @@ export default function ContactUs() {
           <div className="flex-1 min-h-[25rem] rounded-2xl border border-[#d9cfc5] overflow-hidden w-full max-w-lg mx-auto">
             <iframe
               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3532.693830689929!2d85.31170867536838!3d27.700489225968015!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb18fcb77fd4bd%3A0x58099b1df78e8b08!2sLalitpur%2C%20Nepal!5e0!3m2!1sen!2snp!4v1709000000000!5m2!1sen!2snp"
+              title="Our location in Lalitpur, Nepal"
               width="100%"
               height="100%"
               style={{ border: 0, minHeight: "400px" }}

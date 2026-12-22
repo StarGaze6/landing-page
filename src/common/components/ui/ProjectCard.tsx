@@ -16,10 +16,10 @@ interface ProjectCardProps {
 }
 
 export default function ProjectCard({ project }: ProjectCardProps) {
-  const [activeThumb, setActiveThumb] = useState(0);
+  const [activeThumb, setActiveThumb] = useState(-1);
 
   const currentImage =
-    activeThumb === 0 ? project.mainImage : project.thumbnails[activeThumb - 1];
+    activeThumb === -1 ? project.mainImage : project.thumbnails[activeThumb];
 
   return (
     <div className="group flex-1 max-w-[23.125rem] min-w-0 flex flex-col rounded-2xl overflow-hidden shadow-sm">
@@ -41,10 +41,11 @@ export default function ProjectCard({ project }: ProjectCardProps) {
       </div>
 
       {/* Thumbnails */}
-      <div className="flex gap-1.5 px-3.5 py-2.5">
+      <div className="flex gap-1.5 px-3.5 py-2.5 overflow-x-auto">
         {project.thumbnails.map((img, idx) => (
           <button
             key={idx}
+            aria-label={`View ${project.title} image ${idx + 1}`}
             onClick={() => setActiveThumb(idx)}
             className={`rounded-md overflow-hidden shrink-0 p-0 bg-transparent cursor-pointer transition-all duration-200 border-2 ${
               activeThumb === idx ? "border-secondary-1" : "border-transparent"
