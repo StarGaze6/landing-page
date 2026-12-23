@@ -3,10 +3,13 @@ export const projects = [
     id: "1",
     title: "A welcoming space.",
     location: "Baglung",
-    subtitle: "A perfect blend of neoclassical detailing",
-    //, showcasing a perfect blend of neoclassical detailing with clean lines and warmth of modern design.",
+    subtitle: "AT SIFAL MR. NAWARAJ TIMALSINA",
     mainImage: "/sites/baglung/1.png",
-    thumbnails: ["/sites/baglung/2.png", "/sites/baglung/3.png", "/sites/baglung/4.png"],
+    thumbnails: [
+      "/sites/baglung/2.png",
+      "/sites/baglung/3.png",
+      "/sites/baglung/4.png",
+    ],
   },
   {
     id: "2",
@@ -26,7 +29,11 @@ export const projects = [
     location: "Katunje",
     subtitle: "AT SIFAL MR. NAWARAJ TIMALSINA",
     mainImage: "/sites/katunje/1.png",
-    thumbnails: ["/sites/katunje/2.png", "/sites/katunje/3.png", "/sites/katunje/4.png"],
+    thumbnails: [
+      "/sites/katunje/2.png",
+      "/sites/katunje/3.png",
+      "/sites/katunje/4.png",
+    ],
   },
   {
     id: "4",
@@ -40,12 +47,12 @@ export const projects = [
       "/sites/ember_invy/first_floor/5.jpeg",
     ],
   },
-  {
+  /*  {
     id: "5",
     title: "Office Interior Design",
     location: "Lalitpur",
     subtitle: "AT PATAN MS. SUNITA MAHARJAN",
     mainImage: "/image7.png",
     thumbnails: ["/image8.png", "/image9.png", "/image10.png"],
-  },
+  }, */
 ];
