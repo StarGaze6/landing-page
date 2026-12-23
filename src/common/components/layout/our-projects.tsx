@@ -114,6 +114,8 @@ export default function OurProjects() {
             {Array.from({ length: dotCount }).map((_, i) => (
               <button
                 key={i}
+                aria-label={`Go to project page ${i + 1}`}
+                aria-current={activeDot === i ? "page" : undefined}
                 onClick={() => {
                   setDirection(i > activeDot ? 1 : -1);
                   setStartIndex(Math.min(i * step, maxStart));

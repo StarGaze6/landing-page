@@ -19,7 +19,7 @@ export const projects = [
     mainImage: "/sites/budanilkantha/1.png",
     thumbnails: [
       "/sites/budanilkantha/2.png",
-      "/sites/budanilkantha/3.png",
+      "/sites/budanilkantha/5.png",
       "/sites/budanilkantha/4.png",
     ],
   },
